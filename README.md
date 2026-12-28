@@ -19,3 +19,7 @@ To use your own file: `python report.py yourfile.csv`, with columns
 
 ## Note
 The sample data is synthetic. It demonstrates the process, not real business results.
+
+## Projects
+
+- [Sales Customer Analysis](sales-customer-analysis/) - SQL and Python analysis of monthly revenue and customer segments.
